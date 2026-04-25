@@ -1,0 +1,87 @@
+# Claude
+CLAUDE.MD
+CLAUDE.md
+claude.md
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+*.onnx
+*.tflite
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
+
+# Logs / temp
+*.log
+/tmp/
+.DS_Store
+Thumbs.db
+
+# Editors / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ----- Unity -----
+# Generated folders
+unity/Pose Track/[Ll]ibrary/
+unity/Pose Track/[Tt]emp/
+unity/Pose Track/[Oo]bj/
+unity/Pose Track/[Bb]uild/
+unity/Pose Track/[Bb]uilds/
+unity/Pose Track/[Ll]ogs/
+unity/Pose Track/[Uu]ser[Ss]ettings/
+unity/Pose Track/[Mm]emoryCaptures/
+unity/Pose Track/[Rr]ecordings/
+
+# Asset meta data for ignored folders
+unity/Pose Track/[Aa]ssets/AssetStoreTools*
+
+# Visual Studio / Rider / MonoDevelop
+unity/Pose Track/ExportedObj/
+unity/Pose Track/.consulo/
+unity/Pose Track/*.csproj
+unity/Pose Track/*.unityproj
+unity/Pose Track/*.sln
+unity/Pose Track/*.suo
+unity/Pose Track/*.tmp
+unity/Pose Track/*.user
+unity/Pose Track/*.userprefs
+unity/Pose Track/*.pidb
+unity/Pose Track/*.booproj
+unity/Pose Track/*.svd
+unity/Pose Track/*.pdb
+unity/Pose Track/*.mdb
+unity/Pose Track/*.opendb
+unity/Pose Track/*.VC.db
+
+# Unity3D generated file on crash reports
+unity/Pose Track/sysinfo.txt
+
+# Builds
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Crashlytics generated file
+crashlytics-build.properties
+
+# Packed Addressables
+unity/Pose Track/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+
+# Temporary auto-generated Android Assets
+unity/Pose Track/[Aa]ssets/[Ss]treamingAssets/aa.meta
+unity/Pose Track/[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# Tracker binary (regenerate locally)
+unity/Pose Track/Assets/StreamingAssets/tracker/pose_tracker

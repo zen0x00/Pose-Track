@@ -1,0 +1,23 @@
+{
+  "camera_index": 0,
+  "width": 640,
+  "height": 480,
+  "infer_fps": 30,
+  "smoothing": 0.5,
+  "host": "127.0.0.1",
+  "port": 5005,
+  "preview_port": 5006,
+  "preview_enabled": true,
+  "preview_width": 320,
+  "preview_jpeg_quality": 60,
+  "lock_enabled": true,
+  "lock_max_jump": 0.2,
+  "lock_relock_seconds": 1.0,
+  "lock_min_confidence": 0.3,
+  "manual_lock_enabled": true,
+  "lock_pose_hold_frames": 8,
+  "unlock_pose_hold_frames": 8,
+  "gesture_min_confidence": 0.4,
+  "gesture_y_margin": 0.02,
+  "model_path": "movenet_lightning.onnx"
+}
